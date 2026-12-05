@@ -3,8 +3,9 @@
 # 雾雨卢本伟
 
 这里是卢本伟广场！  
-其实我是个baka（嘘）
-
+其实我是个baka（嘘）  
+![Touhou](https://img.shields.io/badge/Touhou_Project-Awesome-DC143C?style=flat-square)
+![Backend](https://img.shields.io/badge/Backend-Development-2563EB?style=flat-square)  
 [![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/lbw14514?lang=zh)](https://ghfind.com/u/lbw14514?ref=badge)
 
 </div>
