@@ -1,7 +1,7 @@
 <div align="center">
 
 # 宇佐煎香鱼
-
+雾雨卢本伟是我的曾用名哦  
 这里是卢本伟广场！  
 其实我是个baka（嘘）  
 ![Touhou](https://img.shields.io/badge/Touhou_Project-Awesome-DC143C?style=flat-square)
